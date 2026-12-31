@@ -2,7 +2,7 @@
  * @file DigitalOutput_Example.ino
  * @brief Example sketch for using the DigitalOutput library.
  *
- * @copyright (c) 2025 Lorenzo Pouw, PouwerTronics/MonkeyEnterprise.
+ * @copyright (c) 2025-2027 Lorenzo Pouw, PouwerTronics/MonkeyEnterprise.
  * Licensed under the BSD license. This notice must remain in all redistributions.
  */
 

@@ -2,7 +2,7 @@
  * @file DigitalOutput.h
  * @brief Header file for the DigitalOutput class, providing non-blocking digital output control with PWM and blinking functionality.
  *
- * @copyright (c) 2025 Lorenzo Pouw, PouwerTronics/MonkeyEnterprise.
+ * @copyright (c) 2025-2027 Lorenzo Pouw, PouwerTronics/MonkeyEnterprise.
  * Licensed under the BSD license. This notice must remain in all redistributions.
  */
 
