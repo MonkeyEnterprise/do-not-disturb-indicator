@@ -2,7 +2,7 @@
  * @file Config_Example.ino
  * @brief Example sketch for using the Register class to store a configuration struct in EEPROM.
  * 
- * @copyright (c) 2025 Lorenzo Pouw, PouwerTronics/MonkeyEnterprise.
+ * @copyright (c) 2025-2027 Lorenzo Pouw, PouwerTronics/MonkeyEnterprise.
  * Licensed under the BSD license. This notice must remain in all redistributions.
  */
 
